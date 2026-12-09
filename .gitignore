@@ -1,0 +1,42 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Healthcare datasets
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.parquet
+
+# Database files
+*.db
+*.sqlite
+*.dump
+
+# Machine learning models
+*.pkl
+*.joblib
+
+# Logs
+logs/
+*.log
+
+# IDE and macOS
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
